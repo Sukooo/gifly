@@ -24,7 +24,7 @@ rusty-leveldb = "4.0.2"
 tray-icon = "0.26.1"
 ureq = "3.5.1"
 velopack = "1.2.161"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_Security",
     "Win32_UI_WindowsAndMessaging",
